@@ -1,0 +1,1 @@
+# tool_for_guide_beginners_in_tech_industry_1
